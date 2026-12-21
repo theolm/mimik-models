@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "model_id": "omnivoice",
+  "display_name": "OmniVoice",
+  "version": "1.0.0",
+  "release_tag": "omnivoice-v1.0.0",
+  "engine_compatibility": {
+    "min_engine_version": "1.0.0",
+    "format": "gguf"
+  },
+  "license": "CC-BY-NC-4.0",
+  "source": {
+    "upstream": "https://huggingface.co/k2-fsa/OmniVoice",
+    "conversion": "https://huggingface.co/Serveurperso/OmniVoice-GGUF"
+  },
+  "total_bytes": 1029703168,
+  "files": [
+    {
+      "name": "omnivoice-base-Q8_0.gguf",
+      "role": "base",
+      "quantization": "Q8_0",
+      "size_bytes": 656395008,
+      "sha256": "2882d887921798aea13d45236556bdf8012842ab6f8cd2690943eead6289f298",
+      "url": "https://github.com/theolm/mimik-models/releases/download/omnivoice-v1.0.0/omnivoice-base-Q8_0.gguf"
+    },
+    {
+      "name": "omnivoice-tokenizer-BF16.gguf",
+      "role": "tokenizer",
+      "quantization": "BF16",
+      "size_bytes": 373308160,
+      "sha256": "c2179e4cf528b19fea22a5be94c34c083877bb5fc28ac0245d2b4299a262dcec",
+      "url": "https://github.com/theolm/mimik-models/releases/download/omnivoice-v1.0.0/omnivoice-tokenizer-BF16.gguf"
+    }
+  ]
+}
